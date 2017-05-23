@@ -3,4 +3,5 @@
 * 20170523162003.json was created at 16:20:03 on 05-23-2017 and the filename includes no optional descriptors. This file name includes the bare minimum amount of information parsing.
 * File names that do not begin as `YYYYMMDDHHMMSS` will not be parsed. However, you could assign an arbitrary 14-digit date (anytime after the first ever tweet). 
 * File names that do not end as `.json` will not be parsed. Files dumped from the Twitter Streaming API are actually in quasi-JSON format, meaning that that each line corresponds to a tweet which is in JSON format but the overall files do not provide containers or comma separators between tweet objects. 
+
 The current parser reads in each .json file, holds it in memory, reformats it to proper JSON format, and then iterates through each tweet. There are memory considerations for taking this approach, as very large file/JSON objects may not fit in working memory. Future implementations of the parser should overcome this by reading in each line (i.e., tweet), converting that to JSON and proceeding one line at a time rather than one file at a time.
