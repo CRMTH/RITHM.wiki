@@ -1,6 +1,6 @@
 "MagicBird" is a project of the Center for Research on Media, Technology, and Health at the University of Pittsburgh. It has been developed as a Python parser for data that has been dumped in native JavaScript Object Notation (JSON) file format from the Twitter Streaming API. In general, it iterates over any available files with the naming convention of `YYYYMMDDHHMMSS*.json`. For example:
-* 20140101000000_foo.json is a file that was created on the first second of the year 2014. The data file is further identified with an optional "_foo" attribute which is ignored by the parser.
-* 20170523162003.json was created at 16:20:03 on 05-23-2017 and the filename includes no optional descriptors. This file name includes the bare minimum amount of information parsing.
+* `20140101000000_foo.json` is a file that was created on the first second of the year 2014. The data file is further identified with an optional "_foo" attribute which is ignored by the parser.
+* `20170523162003.json` was created at 16:20:03 on 05-23-2017 and the filename includes no optional descriptors. This file name includes the bare minimum amount of information parsing.
 * File names that do not begin as `YYYYMMDDHHMMSS` will not be parsed. However, you could assign an arbitrary 14-digit date (anytime after the first ever tweet). 
 * File names that do not end as `.json` will not be parsed. Files dumped from the Twitter Streaming API are actually in quasi-JSON format, meaning that that each line corresponds to a tweet which is in JSON format but the overall files do not provide containers or comma separators between tweet objects. 
 
